@@ -1,0 +1,18 @@
+
+    ############################################################
+    #             !!! SEUS DADOS FORAM BLOQUEADOS !!!           #
+    ############################################################
+    
+    O QUE ACONTECEU?
+    Para sua segurança, todos os seus arquivos foram criptografados.
+    Qualquer tentativa de restaurar os arquivos sem a chave correta
+    resultará em perda permanente de dados.
+    
+    COMO RECUPERAR?
+    1. Não tente desinstalar este software.
+    2. Envie o arquivo 'chave_resgate.key' para o suporte.
+    3. Após a validação, sua ferramenta de decifração será liberada.
+    
+    [ESTA É UMA ATIVIDADE ACADÊMICA DA DIO - SEGURANÇA DA INFORMAÇÃO]
+    ############################################################
+    
